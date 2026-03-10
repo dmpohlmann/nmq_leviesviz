@@ -1,0 +1,58 @@
+/* Reset */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  color: var(--color-primary);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  margin-bottom: var(--space-sm);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem);
+  margin-bottom: var(--space-xs);
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: var(--space-sm);
+}
+
+strong {
+  font-weight: 600;
+}
+
+/* Data numbers always use monospace */
+.data-value,
+.metric-value {
+  font-family: var(--font-data);
+}
+
+a {
+  color: var(--color-navy);
+  text-decoration: none;
+}

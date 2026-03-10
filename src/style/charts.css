@@ -1,0 +1,58 @@
+/* Chart containers */
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto var(--space-lg);
+}
+
+.chart-container.wide {
+  max-width: 900px;
+}
+
+.chart-container.compact {
+  max-width: 600px;
+}
+
+.chart-container canvas {
+  width: 100% !important;
+}
+
+/* Chart legend custom styling (if needed beyond Chart.js defaults) */
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+  font-size: 0.85rem;
+}
+
+.chart-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chart-legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+/* Axis note for truncated scales */
+.chart-note {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-top: -8px;
+  margin-bottom: var(--space-sm);
+  font-style: italic;
+}
+
+/* Responsive chart heights */
+@media (max-width: 768px) {
+  .chart-container {
+    max-width: 100%;
+  }
+}

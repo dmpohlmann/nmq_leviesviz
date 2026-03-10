@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test -d /c/Users/david/repositories/nmq_leviesviz)",
+      "Bash(python -c \":*)",
+      "Bash(git -C /c/Users/david/repositories/nmq_leviesviz log --oneline)",
+      "mcp__Windows-MCP__Shell",
+      "Bash(dir \"C:\\\\Users\\\\david\\\\repositories\\\\nmq_leviesviz\")",
+      "Bash(node --version)",
+      "Bash(git -C /c/Users/david/repositories/nmq_leviesviz log --oneline --all)",
+      "Bash(git -C /c/Users/david/repositories/nmq_leviesviz show --name-status)",
+      "mcp__Windows-MCP__Snapshot",
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(npm create vite@latest . -- --template vanilla)",
+      "Bash(npm install)",
+      "Bash(npm install chart.js chartjs-plugin-datalabels chartjs-plugin-annotation)",
+      "Bash(npm install vite chart.js chartjs-plugin-datalabels chartjs-plugin-annotation)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where node)",
+      "Bash(where npm)",
+      "Bash(where npx)",
+      "Bash(command -v node)",
+      "Bash(command -v npm)",
+      "Bash(/c/Users/david/repositories/nmq_leviesviz/node_modules/.bin/vite --version)",
+      "Bash(node node_modules/vite/bin/vite.js build)",
+      "Bash(stat --format=\"%s %n\" /c/Users/david/repositories/nmq_leviesviz/dist/assets/* /c/Users/david/repositories/nmq_leviesviz/dist/index.html)",
+      "Bash(du -b /c/Users/david/repositories/nmq_leviesviz/dist/assets/* /c/Users/david/repositories/nmq_leviesviz/dist/index.html)"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+:root {
+  /* Brand colors */
+  --color-logo-green: #384741;
+  --color-dark-grey: #414042;
+  --color-grey: #9D9A9B;
+  --color-green: #6A7D70;
+  --color-yellow: #E4C071;
+  --color-pink: #E68E8A;
+
+  /* Complementary */
+  --color-navy: #2C3E50;
+  --color-slate-blue: #5B7B8A;
+  --color-cream: #F7F3EB;
+  --color-ivory: #FFFDF5;
+  --color-burgundy: #7A3B4E;
+  --color-terracotta: #C47B5A;
+  --color-sage: #A8BFA8;
+
+  /* Semantic */
+  --color-primary: var(--color-logo-green);
+  --color-text: var(--color-dark-grey);
+  --color-text-muted: var(--color-grey);
+  --color-bg: var(--color-ivory);
+  --color-bg-card: var(--color-cream);
+  --color-option1: var(--color-green);
+  --color-option1-light: var(--color-sage);
+  --color-option2: var(--color-terracotta);
+  --color-option2-light: var(--color-pink);
+  --color-danger: var(--color-burgundy);
+  --color-highlight: var(--color-yellow);
+  --color-success: #4a7c59;
+
+  /* Typography */
+  --font-body: 'Roboto', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Roboto Serif', Georgia, serif;
+  --font-data: 'Roboto Mono', 'Courier New', monospace;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Layout */
+  --max-width: 1040px;
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+}

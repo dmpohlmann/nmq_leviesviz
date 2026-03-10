@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2025-26 Levy Options Analysis | Northmarque CTS 43944</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;700&family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+
+    <!-- ====== HERO ====== -->
+    <section class="hero section">
+      <div class="container">
+        <h1>2025-26 Levy Options Analysis</h1>
+        <p class="subtitle">Understanding the financial impact of your levy discount structure</p>
+        <p class="scheme-info">Northmarque &middot; CTS 43944 &middot; 68 Lots</p>
+      </div>
+    </section>
+
+    <!-- ====== EXECUTIVE SUMMARY ====== -->
+    <section class="section" id="summary">
+      <div class="container">
+        <div class="section-header">
+          <h2>At a Glance</h2>
+          <p>Two options have been prepared for the 2025-26 financial year. Both use the same gross levy of $8,400 per lot. The difference is in how the early-payment discount is calculated &mdash; and whether the scheme collects enough to fund the adopted budget.</p>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric-card option1">
+            <div class="metric-label">Option 1 &mdash; Net per Lot</div>
+            <div class="metric-value" data-counter="7257">$0</div>
+            <div class="metric-desc"><span class="badge recommended">Recommended</span> Budget met</div>
+          </div>
+          <div class="metric-card option2">
+            <div class="metric-label">Option 2 &mdash; Net per Lot</div>
+            <div class="metric-value" data-counter="7143">$0</div>
+            <div class="metric-desc"><span class="badge caution">Caution</span> Budget shortfall</div>
+          </div>
+          <div class="metric-card danger">
+            <div class="metric-label">Budget Shortfall (Option 2)</div>
+            <div class="metric-value" data-counter="-7379">$0</div>
+            <div class="metric-desc">Less revenue than required</div>
+          </div>
+        </div>
+
+        <div class="callout highlight">
+          <p>Option 2 saves each owner <strong class="data-value">$114</strong> per year in discounts. But across 68 lots, that means the scheme collects <strong class="data-value">$7,379</strong> less than the adopted budget requires. That shortfall does not disappear &mdash; it becomes everyone's problem.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== QUARTERLY COMPARISON ====== -->
+    <section class="section" id="quarterly" data-chart="quarterly">
+      <div class="container">
+        <div class="section-header">
+          <h2>Quarterly Payment Comparison</h2>
+          <p>Both options start with the same Period 1 levy of $1,785. The difference emerges in Quarters 2 through 4, where Option 2's flat 15% discount results in a slightly lower payment &mdash; but less revenue for the scheme.</p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="chart-quarterly"></canvas>
+        </div>
+        <p class="chart-note">Y-axis starts at $1,700 to highlight the per-quarter differences</p>
+
+        <div class="callout">
+          <p><strong>Option 1:</strong> <span class="data-value">$1,824</span>/quarter (Q2-Q4) &nbsp;&bull;&nbsp; <strong>Option 2:</strong> <span class="data-value">$1,786</span>/quarter (Q2-Q4)</p>
+          <p>A difference of just <strong class="data-value">$38 per quarter</strong> per lot &mdash; but the cumulative effect on the budget is significant.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== DISCOUNT TRADE-OFF ====== -->
+    <section class="section" id="discount" data-chart="discount">
+      <div class="container">
+        <div class="section-header">
+          <h2>The Discount Trade-off</h2>
+          <p>Both options apply the same gross levy of $8,400 per lot per year. The difference is how much is given back as an early-payment discount &mdash; and how much is left to fund the budget.</p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="chart-discount"></canvas>
+        </div>
+
+        <div class="callout warning">
+          <p><strong>Option 2 gives $114 more in discount per lot.</strong> Across 68 lots, that is <strong class="data-value">$7,752</strong> less revenue collected for the scheme. A larger discount is only beneficial if the budget can still be met. Under Option 2, it cannot.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BUDGET SHORTFALL ====== -->
+    <section class="section" id="shortfall" data-chart="shortfall">
+      <div class="container">
+        <div class="section-header">
+          <h2>Can the Budget Be Met?</h2>
+          <p>The adopted budget requires <span class="data-value">$493,103</span> in net revenue (after discounts) to fund all operations. Only one option achieves this.</p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="chart-shortfall"></canvas>
+        </div>
+
+        <div class="callout warning">
+          <p><strong>A shortfall means one of three outcomes:</strong></p>
+          <p>1. <strong>Cut services</strong> &mdash; defer maintenance, reduce building management hours<br>
+             2. <strong>Raise a special levy</strong> &mdash; an additional charge to all owners mid-year<br>
+             3. <strong>Draw down the sinking fund</strong> &mdash; depleting reserves meant for future capital works</p>
+          <p>None of these are desirable. All cost owners more than the $114 saved.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== YEAR-ON-YEAR TREND ====== -->
+    <section class="section" id="trend" data-chart="trend">
+      <div class="container">
+        <div class="section-header">
+          <h2>Levy Trend: Year on Year</h2>
+          <p>How have levies changed over the past three financial years? Context matters &mdash; particularly the elimination of special contributions in 2025-26.</p>
+        </div>
+
+        <div class="chart-container wide">
+          <canvas id="chart-trend"></canvas>
+        </div>
+
+        <div class="callout success">
+          <p><strong>No special contributions are proposed for 2025-26.</strong> In 2024-25, each lot paid <span class="data-value">$1,213</span> in special contributions on top of standard levies. The proposed 2025-26 budget funds the sinking fund properly, eliminating that need.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BUDGET BREAKDOWN ====== -->
+    <section class="section" id="breakdown" data-chart="breakdown">
+      <div class="container">
+        <div class="section-header">
+          <h2>Where the Money Goes</h2>
+          <p>Every dollar collected funds essential services for the scheme. The budget reflects actual costs &mdash; not estimates or padding.</p>
+        </div>
+
+        <div class="chart-container compact">
+          <canvas id="chart-breakdown"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== PHILOSOPHY COMPARISON ====== -->
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="section-header">
+          <h2>Two Approaches, One Budget</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="philosophy-card recommended">
+            <div class="card-title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Option 1 &mdash; Budget First
+            </div>
+            <div class="card-body">
+              <p>Levies are calculated from the adopted budget, assuming all owners take the discount. The effective discount rate is approximately 13.6%.</p>
+              <p>If any owner does <em>not</em> pay early, their full-rate payment becomes beneficial surplus &mdash; an extra buffer for the body corporate. The scheme always meets its obligations.</p>
+              <p><strong>Outcome:</strong> Budget is fully funded. Any late payments create surplus, not shortfall.</p>
+            </div>
+          </div>
+
+          <div class="philosophy-card caution">
+            <div class="card-title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              Option 2 &mdash; Discount First
+            </div>
+            <div class="card-body">
+              <p>A flat 15% discount is applied to the total levy amount including GST. Every owner gets a larger discount than under Option 1.</p>
+              <p>However, this mathematically cannot collect enough to fund the adopted budget. The scheme starts the year in deficit &mdash; before a single invoice goes out.</p>
+              <p><strong>Outcome:</strong> Budget is underfunded by <span class="data-value">$7,379</span>. The shortfall must be covered somehow.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="banner-callout">
+          Meeting the budget is not optional. A bigger discount that creates a shortfall is not a saving &mdash; it is a deferral of costs that owners will pay later, often at greater expense.
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== RECOMMENDATION ====== -->
+    <section class="section" id="recommendation">
+      <div class="container">
+        <div class="recommendation-card">
+          <h2>Option 1 Is the Responsible Choice</h2>
+          <div class="rec-metrics">
+            <div class="rec-metric">
+              <div class="value data-value">$7,257</div>
+              <div class="label">Net per lot per year</div>
+            </div>
+            <div class="rec-metric">
+              <div class="value data-value">$493,476</div>
+              <div class="label">Total scheme revenue</div>
+            </div>
+            <div class="rec-metric">
+              <div class="value data-value" style="color: var(--color-success);">+$373</div>
+              <div class="label">Budget surplus</div>
+            </div>
+          </div>
+          <p>Every lot pays a fair share. The budget is met. The scheme is funded. Essential services are maintained without the need for special levies or sinking fund drawdowns.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer section">
+      <div class="container">
+        <p><strong>Northmarque &middot; CTS 43944</strong></p>
+        <p>68 Lots &middot; Financial Year 01 August 2025 &ndash; 31 July 2026</p>
+        <p style="margin-top: var(--space-sm);">Figures based on the adopted 2025-26 budget worksheet. All per-lot amounts assume payment within the discount period. Prepared March 2026.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
